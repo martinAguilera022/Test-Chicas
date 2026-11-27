@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Qué chica soy?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&family=Playfair+Display:ital,wght@1,700;1,900&family=Abril+Fatface&family=Special+Elite&family=Bevan&family=Rye&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="start">
+<img class="d d-a" src="img/estrellas-1.webp" alt=""><img class="d d-b" src="img/estrellas-2.webp" alt=""><img class="d d-c" src="img/estrellas-3.webp" alt=""><img class="d d-a2" src="img/estrellas-1.webp" alt=""><img class="d d-top" src="img/marco-bicho-flor.webp" alt=""><div id="stars" hidden></div>
+
+<main>
+  <section class="screen on" id="start">
+    <p class="kicker">TEST DE</p>
+    <div class="title"><div class="ransom" id="t1" aria-label="¿Qué chica soy?"></div></div>
+    <p class="lead">Descubrí qué chica eres</p>
+    <button class="imgbtn" id="go" aria-label="¿Iniciemos?"><img src="img/boton-iniciemos.webp" alt="¿INICIEMOS?"></button>
+    
+  </section>
+
+  <section class="screen" id="quiz">
+    <div class="card">
+      <div class="qhead"><div class="num" id="num">1</div><p class="q" id="q"></p></div>
+      <fieldset class="opts" id="opts"><legend class="sr" style="position:absolute;left:-9999px">Elegí una respuesta</legend></fieldset>
+      <div class="row"><span class="count" id="count"></span><button class="imgbtn" id="next" disabled aria-label="Siguiente"><img src="img/numero-ext.webp" alt="SIGUIENTE"></button></div>
+    </div>
+  </section>
+
+  <section class="screen res" id="result">
+    <div class="note">
+      <p class="kicker">ME PAREZCO A</p>
+      <div class="ransom" id="name"></div>
+      <div class="bars" id="bars"></div>
+    </div>
+    <button class="tape again" id="again">VOLVER A EMPEZAR</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
