@@ -10,7 +10,7 @@
 	--numero-alto: clamp(58px, 11vw, 92px); /* alto de los números de pregunta */
 	--circulo: 38px; /* circulitos de las opciones */
 	--papel-ancho: min(100%, 520px); /* papel amarillo del resultado */
-	--marco-max: 1500px; /* ancho máximo del marco bicho/flor */
+	--marco-max: 3000px; /* ancho máximo del marco bicho/flor */
 	--estrellas-arriba-izq: min(42vw, 380px); /* inicio */
 	--estrellas-abajo-izq: min(30vw, 270px); /* inicio */
 	--estrellas-arriba-der: min(46vw, 420px); /* resultado */
