@@ -544,3 +544,17 @@ body.quiz main {
 	justify-content: center;
 	padding: 40px 8%;
 }
+/* Arreglo: texto del resultado */
+.note {
+	filter: none;
+}
+.note .kicker,
+.note .bar span {
+	position: relative;
+	z-index: 5;
+	color: #111;
+}
+.note .ransom {
+	position: relative;
+	z-index: 1;
+}
